@@ -1,0 +1,77 @@
+RezRouting.Net WIKI - Contents
+
+# Introduction
+
+# Thinking Resourcefully
+
+# Walkthrough - outline of features
+
+    Example ASP.Net MVC - evolution - attempt to show range of options:
+
+    - Start with /products and display routes mapped manually
+
+    - Partition controllers
+
+    - Add items, more routes and controllers
+
+    - Evolve to CRUD convention - a lot less code
+
+    - Evolve to task-based convention
+
+
+
+*
+# Resource Configuration
+
+    Resources
+    
+        Root resource
+
+        Collections
+
+        Collection Items
+
+        Singular
+
+    Options
+
+    Route Conventions
+*
+
+*
+# ASP.Net MVC
+
+    Resource Configuration (see above)
+
+    Mapping Routes
+
+        Areas
+
+    Route Conventions
+
+        Introduction
+
+            Principle of conventions, difference between manual route, example of convention route, e.g. collection Index action
+
+            Applying a convention
+
+            Specifying controllers
+
+        Crud
+
+            Overview of routes
+
+        Task
+
+            Overview of routes
+
+        Custom Conventions
+
+    URL Generation
+
+        Extension Methods
+
+        Expression tree
+
+        Indexing
+*
