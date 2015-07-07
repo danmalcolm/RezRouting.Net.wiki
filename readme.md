@@ -15,7 +15,9 @@ This type of URL structure fits a wide range of scenarios and is in use on many 
 
 ASP.Net web application frameworks like ASP.Net MVC and ASP.Net Web API have a very simple "flat" route structure by default. This doesn't support a hierarchy of resources or scale easily to more complex applications. It also encourages developers to add lots of unrelated operations to a single controller class. There's also a good chance that the URLs generated from these routes will include capital letters, which look horrible.
 
-RezRouting's route configuration API makes it easy to define a hierarchy of resources within your application and the routes that apply to them. Features include:
+RezRouting's route configuration API makes it easy to define a hierarchy of resources within your application and the routes that apply to them.
+
+Features include:
 
 - Routing conventions automatically map routes based on actions supported by each resource's controllers
 - Use CRUD route conventions for simpler applications - similar to Ruby on Rails' [Resource Routing](http://guides.rubyonrails.org/routing.html#resource-routing-the-rails-default)
